@@ -1,0 +1,4 @@
+subgroup,n_instances,n_days,rho_adaptive,p_adaptive,rho_W10_fixed,p_W10_fixed,adaptive_wins
+SHORT (<0.5×mean),19,389,0.0636,0.2108,-0.1219,0.0649,False
+MEDIUM (0.5–1.5×mean),5,380,0.1808,0.0004,0.1229,0.0245,False
+LONG (>1.5×mean),3,437,0.0693,0.1484,0.0955,0.0532,True

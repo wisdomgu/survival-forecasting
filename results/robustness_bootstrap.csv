@@ -1,0 +1,2 @@
+ticker,point_rho,point_p,ci_lower,ci_upper,pct_negative,stable
+IWM,-0.0537,0.2301,-0.1405,0.0313,90.8,False

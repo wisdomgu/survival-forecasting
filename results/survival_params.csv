@@ -1,0 +1,17 @@
+ticker,model_type,covariate,coef,n,c_index,weibull_shape
+SPY,per_asset,entropy_at_start,0.63548,10,0.2,0.7108
+SPY,per_asset,stay_prob_at_start,-0.49528,10,0.2,0.7108
+QQQ,pooled_equity_index,entropy_at_start,0.34223,18,0.3841,0.2881
+QQQ,pooled_equity_index,stay_prob_at_start,-0.08374,18,0.3841,0.2881
+IWM,pooled_equity_index,entropy_at_start,0.34223,18,0.3841,0.2881
+IWM,pooled_equity_index,stay_prob_at_start,-0.08374,18,0.3841,0.2881
+ETH-USD,per_asset,entropy_at_start,0.11805,14,0.3901,0.2261
+ETH-USD,per_asset,stay_prob_at_start,0.28653,14,0.3901,0.2261
+BTC-USD,pooled_crypto,entropy_at_start,0.08093,19,0.3757,0.1486
+BTC-USD,pooled_crypto,stay_prob_at_start,0.29008,19,0.3757,0.1486
+AAPL,per_asset,entropy_at_start,-0.21188,8,0.3148,0.1286
+AAPL,per_asset,stay_prob_at_start,-0.34256,8,0.3148,0.1286
+GLD,median_fallback,entropy_at_start,,0,,
+GLD,median_fallback,stay_prob_at_start,,0,,
+TLT,median_fallback,entropy_at_start,,0,,
+TLT,median_fallback,stay_prob_at_start,,0,,

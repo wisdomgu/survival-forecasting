@@ -1,0 +1,4 @@
+sub_type,n,c_index,weibull_shape,note
+crash,35,0.4349,0.1905,
+bearish,19,0.3533,0.0651,
+pooled_both,54,0.4396,0.115,baseline for comparison

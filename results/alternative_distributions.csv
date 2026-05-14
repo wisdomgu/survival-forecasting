@@ -1,0 +1,17 @@
+group,distribution,n,c_index,note
+all_pooled,weibull,54,0.4396,
+all_pooled,lognormal,54,0.4331,
+all_pooled,loglogistic,54,0.436,
+all_pooled,cox_ph,54,0.5612,semi-parametric; no shape assumption
+pool_equity_index,weibull,18,0.3841,
+pool_equity_index,lognormal,18,0.4503,
+pool_equity_index,loglogistic,18,0.457,
+pool_equity_index,cox_ph,18,0.6093,semi-parametric; no shape assumption
+pool_crypto,weibull,19,0.3757,
+pool_crypto,lognormal,19,0.3935,
+pool_crypto,loglogistic,19,0.4112,
+pool_crypto,cox_ph,19,0.6302,semi-parametric; no shape assumption
+pool_equity,weibull,8,0.3148,
+pool_equity,lognormal,8,0.3148,
+pool_equity,loglogistic,8,0.3889,
+pool_equity,cox_ph,8,0.6852,semi-parametric; no shape assumption

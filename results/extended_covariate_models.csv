@@ -1,0 +1,7 @@
+group,n,c_baseline,c_extended,delta_c,weibull_shape_extended,n_ext_covariates
+all_pooled,49,0.4396,0.4037,-0.0359,0.098,7
+pool_equity_index,15,0.3841,,,,7
+pool_crypto,19,0.3757,,,,7
+pool_commodity,5,,,,,7
+pool_bond,3,,,,,7
+pool_equity,7,0.3148,,,,7

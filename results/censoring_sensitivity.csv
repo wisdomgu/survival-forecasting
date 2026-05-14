@@ -1,0 +1,4 @@
+threshold,n,c_index,weibull_shape,shape_below_1
+90,54,0.44,0.1578,True
+120,54,0.4396,0.115,True
+150,54,0.4396,0.041,True
