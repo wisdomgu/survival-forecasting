@@ -1,5 +1,7 @@
 # Regime Survival Forecasting for Adaptive Execution: Beyond Fixed Aggregation Windows
 
+[![DOI](https://zenodo.org/badge/1237893017.svg)](https://doi.org/10.5281/zenodo.20176384)
+
 This study asks whether survival models can replace the fixed aggregation
 window in HMM-based regime-aware execution with a per-instance prediction
 of remaining bearish regime duration. The answer is no, and this repository
